@@ -1,0 +1,5 @@
+{
+  "name": "WebP Image Compressor",
+  "description": "A fast and easy tool to compress single or batch images into WebP and other formats.",
+  "requestFramePermissions": []
+}
